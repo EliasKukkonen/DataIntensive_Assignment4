@@ -1,0 +1,7 @@
+[
+  { "_id": 1000, "product_id": 1, "warehouse": "Turku Central",    "stock": 150 },
+  { "_id": 1001, "product_id": 2, "warehouse": "Tampere Hub",       "stock": 85 },
+  { "_id": 1002, "product_id": 3, "warehouse": "Oulu Warehouse",    "stock": 210 },
+  { "_id": 1003, "product_id": 4, "warehouse": "Espoo Storage",     "stock": 40 },
+  { "_id": 1004, "product_id": 5, "warehouse": "Vantaa Depot",      "stock": 25 }
+]

@@ -1,0 +1,7 @@
+[
+  { "_id": 1000, "name": "Dairy" },
+  { "_id": 1001, "name": "Produce" },
+  { "_id": 1002, "name": "Bakery" },
+  { "_id": 1003, "name": "Snacks" },
+  { "_id": 1004, "name": "Beverages" }
+]

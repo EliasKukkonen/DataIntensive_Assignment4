@@ -1,0 +1,42 @@
+[
+  {
+    "_id": 1000,
+    "customer_id": 1000,
+    "product_id": 3,
+    "rating": 5,
+    "comment": "The bread was very fresh and tasty.",
+    "review_date": "2025-10-12T00:00:00Z"
+  },
+  {
+    "_id": 1001,
+    "customer_id": 1001,
+    "product_id": 1,
+    "rating": 4,
+    "comment": "Good quality milk, arrived cold.",
+    "review_date": "2025-10-13T00:00:00Z"
+  },
+  {
+    "_id": 1002,
+    "customer_id": 1002,
+    "product_id": 4,
+    "rating": 3,
+    "comment": "Bananas were a bit overripe.",
+    "review_date": "2025-10-14T00:00:00Z"
+  },
+  {
+    "_id": 1003,
+    "customer_id": 1003,
+    "product_id": 2,
+    "rating": 5,
+    "comment": "Potatoes were perfect for cooking.",
+    "review_date": "2025-10-15T00:00:00Z"
+  },
+  {
+    "_id": 1004,
+    "customer_id": 1004,
+    "product_id": 5,
+    "rating": 4,
+    "comment": "Good cheese with fair pricing.",
+    "review_date": "2025-10-16T00:00:00Z"
+  }
+]

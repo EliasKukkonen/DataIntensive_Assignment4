@@ -1,0 +1,7 @@
+[
+  { "_id": 1000, "name": "Arctic Organics",      "country": "Finland" },
+  { "_id": 1001, "name": "Estonia Fresh Farm",   "country": "Estonia" },
+  { "_id": 1002, "name": "Bavaria Natural",      "country": "Germany" },
+  { "_id": 1003, "name": "Nordic Grain Mills",   "country": "Sweden" },
+  { "_id": 1004, "name": "Swiss Alpine Foods",   "country": "Switzerland" }
+]

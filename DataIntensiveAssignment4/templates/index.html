@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+  <div class="container">
+
+
+<div id="resultBox">
+    <h1>Print Content of each DB</h1>
+    <h2>Database Controls</h2>
+
+    <button id="btnSql">Show Helsinki</button>
+    <button id="btnMongo">Show Turku </button>
+    <button id="btnBoth">Show Both </button>
+    <button id="btnActivity">Orders and Reviews</button>
+   
+
+    <h2 id="tableTitle"></h2>
+    <table id="dataTable" class="data-table"></table>
+</div>
+
+    <hr>
+
+    <button id="btnShowForm">Add User</button>
+
+    <hr>
+
+<h2>Admin: Add Order for Customer</h2>
+<form id="addOrderForm">
+  <label>
+    Customer:
+    <select id="orderCustomerSelect"></select>
+  </label>
+  <label>
+    Product:
+    <select id="orderProductSelect"></select>
+  </label>
+  <label>
+    Quantity:
+    <input type="number" id="orderQty" min="1" value="1">
+  </label>
+  <button type="submit">Create Order</button>
+</form>
+
+<p id="orderMessage"></p>
+
+<hr>
+
+<h2>Admin: Add Review for Customer</h2>
+<form id="addReviewForm">
+  <label>
+    Customer:
+    <select id="reviewCustomerSelect"></select>
+  </label>
+  <label>
+    Product:
+    <select id="reviewProductSelect"></select>
+  </label>
+  <label>
+    Rating:
+    <input type="number" id="reviewRating" min="1" max="5" value="5">
+  </label>
+  <label>
+    Comment:
+    <input type="text" id="reviewText" placeholder="Write comment...">
+  </label>
+  <button type="submit">Create Review</button>
+</form>
+
+<p id="reviewMessage"></p>
+
+    <form id="addCustomerForm" style="display:none;">
+      <input type="text" id="custName" placeholder="Name" required>
+      <input type="email" id="custEmail" placeholder="Email" required>
+      <input type="text" id="custCity" placeholder="City" required>
+      <button type="submit">Add Customer</button>
+    </form>
+
+    <p id="insertMessage"></p>
+  </div>
+
+  <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>

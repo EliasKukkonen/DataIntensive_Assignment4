@@ -1,0 +1,7 @@
+[
+  { "_id": 1000, "name": "Emma Korhonen",  "email": "emma.k@example.com",  "city": "Turku" },
+  { "_id": 1001, "name": "Mikko Lehtinen", "email": "mikko.l@example.com", "city": "Tampere" },
+  { "_id": 1002, "name": "Sara Virtanen",  "email": "sara.v@example.com",  "city": "Oulu" },
+  { "_id": 1003, "name": "Antti Niemi",    "email": "antti.n@example.com", "city": "Espoo" },
+  { "_id": 1004, "name": "Laura Saaristo", "email": "laura.s@example.com", "city": "Vantaa" }
+]
